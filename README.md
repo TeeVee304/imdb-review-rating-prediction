@@ -1,4 +1,4 @@
-# IMDb Review Rating Prediction - Classification, Regression and Clustering
+# IMDb Review Rating Prediction: Classification, Regression and Clustering
 
 ![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
